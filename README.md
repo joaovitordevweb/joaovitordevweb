@@ -35,9 +35,9 @@ I'm a Computer Science student at UFRPE who enjoys building software from end to
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Guia Rural**](https://github.com/[DONO-GUIA-RURAL]/[REPO-GUIA-RURAL]) | [Uma frase sobre o que o Guia Rural faz e para quem] | TypeScript |
-| [**Airport Simulation**](https://github.com/[DONO-AEROPORTO]/[REPO-AEROPORTO]) | [Ex.: Simulation of airport operations such as flights, runways and passenger flow] | Java |
-| [**Haskell Interpreter**](https://github.com/[DONO-INTERPRETADOR]/[REPO-INTERPRETADOR]) | [Ex.: Interpreter for a small language, covering parsing and evaluation] | Haskell |
+| [**Guia Rural**]([https://github.com/[DONO-GUIA-RURAL]/[REPO-GUIA-RURAL])](https://github.com/GuiaRural/GuiaRural) | Specialized guide from UFRPE University, designed for freshmen and international students | TypeScript |
+| [**Airport Simulation**] [(https://github.com/[DONO-AEROPORTO]/[REPO-AEROPORTO])](https://github.com/yanntavares/airport-simulator) | Simulation of airport operations such as flights and runways | Java |
+| [**Haskell Interpreter**][(https://github.com/[DONO-INTERPRETADOR]/[REPO-INTERPRETADOR])](https://github.com/yanntavares/interpretador-haskell) |  Interpreter for a small language, covering parsing and evaluation | Haskell |
 
 ---
 
@@ -73,7 +73,7 @@ I'm a Computer Science student at UFRPE who enjoys building software from end to
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/[SEU-LINKEDIN]/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/www.linkedin.com/in/joaovitorsantosdev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:j.vitorsantos.dev@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
