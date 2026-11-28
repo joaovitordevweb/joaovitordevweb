@@ -3,22 +3,23 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2C9CDB&center=true&vCenter=true&width=560&lines=Back-end+development+with+Java+%26+Spring+Boot;Computer+Science+student+%40+UFRPE;Open+to+internship+opportunities" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2C9CDB&center=true&vCenter=true&width=560&lines=Full-Stack+Developer;Java+%E2%80%A2+TypeScript+%E2%80%A2+Spring+Boot;Computer+Science+student+%40+UFRPE;Open+to+internship+opportunities" alt="Typing SVG" />
 
 </div>
 
 ---
 
-👨‍💻 Who I am
+### 👨‍💻 Who I am
 
 I'm a Computer Science student at UFRPE who enjoys building software from end to end: the APIs, data models and architecture behind an application, and the interfaces people actually use. I've worked with Java (Spring Boot), TypeScript, Python, Node.js and C, and my time in IT support taught me to diagnose problems methodically and keep systems running for real users.
 
-🎓 B.Sc. Computer Science @ UFRPE (2025 – 2029)
-📍 Based in Recife, PE, Brazil
-🧩 Interested in REST APIs, data modeling, MVC architecture and OOP
-🌎 Portuguese (native) · English (B1)
-💡 Open to internship opportunities in software development
-```
+- 🎓 **B.Sc. Computer Science** @ UFRPE (2025 – 2029)
+- 📍 Based in **Recife, PE, Brazil**
+- 🧩 Interested in **REST APIs, data modeling, MVC architecture and OOP**
+- 🌎 **Portuguese** (native) · **English** (B1)
+- 💡 Open to **internship opportunities** in software development
+
+---
 
 ### 💼 Experience
 
@@ -30,13 +31,13 @@ I'm a Computer Science student at UFRPE who enjoys building software from end to
 
 ---
 
-### 🚧 Currently building On UFRPE
+### 🚧 Currently building
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Guia Rural**] | [Advanced Guide from UFRPE University ] | TypeScript |
-| [**Airport Simulation**] | [Simulation of airport operations such as flights and runways ] | Java |
-| [**Haskell Interpreter**] | [Interpreter for a small language, covering parsing and evaluation] | Haskell |
+| [**Guia Rural**](https://github.com/[DONO-GUIA-RURAL]/[REPO-GUIA-RURAL]) | [Uma frase sobre o que o Guia Rural faz e para quem] | TypeScript |
+| [**Airport Simulation**](https://github.com/[DONO-AEROPORTO]/[REPO-AEROPORTO]) | [Ex.: Simulation of airport operations such as flights, runways and passenger flow] | Java |
+| [**Haskell Interpreter**](https://github.com/[DONO-INTERPRETADOR]/[REPO-INTERPRETADOR]) | [Ex.: Interpreter for a small language, covering parsing and evaluation] | Haskell |
 
 ---
 
