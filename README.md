@@ -9,23 +9,16 @@
 
 ---
 
-### 👨‍💻 Who I am
+👨‍💻 Who I am
 
-```ts
-const joaoVitor = {
-  role: "Full-Stack Developer & Computer Science student",
-  education: "B.Sc. Computer Science @ UFRPE (2025 – 2029)",
-  location: "Recife, PE, Brazil",
-  focus: ["REST APIs", "Data modeling", "MVC architecture", "OOP"],
-  currentlyBuilding: ["Guia Rural", "Airport Simulation", "Haskell Interpreter"],
-  spokenLanguages: ["Portuguese (native)", "English (B1)"],
-  openTo: "Internship opportunities in software development",
-};
+I'm a Computer Science student at UFRPE who enjoys building software from end to end: the APIs, data models and architecture behind an application, and the interfaces people actually use. I've worked with Java (Spring Boot), TypeScript, Python, Node.js and C, and my time in IT support taught me to diagnose problems methodically and keep systems running for real users.
+
+🎓 B.Sc. Computer Science @ UFRPE (2025 – 2029)
+📍 Based in Recife, PE, Brazil
+🧩 Interested in REST APIs, data modeling, MVC architecture and OOP
+🌎 Portuguese (native) · English (B1)
+💡 Open to internship opportunities in software development
 ```
-
-I'm a Computer Science student at UFRPE who enjoys building the parts of software you don't see: APIs, data models and the architecture that keeps everything organized. I've worked with Java (Spring Boot), Python, Node.js and C, and my time in IT support taught me to diagnose problems methodically and keep systems running for real users.
-
----
 
 ### 💼 Experience
 
@@ -47,16 +40,7 @@ I'm a Computer Science student at UFRPE who enjoys building the parts of softwar
 
 ---
 
-### 📌 Highlighted work
-
-<div align="center">
-  <a href="https://github.com/joaovitordevweb/[REPO-API-PEDIDOS]">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=joaovitordevweb&repo=[REPO-API-PEDIDOS]&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/joaovitordevweb/[REPO-RESTAURANTE]">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=joaovitordevweb&repo=[REPO-RESTAURANTE]&theme=tokyonight&hide_border=true" />
-  </a>
-</div>
+### 📌 Others Projects
 
 - **Order & Inventory Management API** — RESTful API in Java automating the sales flow and inventory control, built on clean architecture principles.
 - **Restaurant Management Desktop System** — JavaFX + FXML desktop app for table and order management, following the MVC pattern, with payment modules.
