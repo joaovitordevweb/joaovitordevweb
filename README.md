@@ -35,10 +35,9 @@ I'm a Computer Science student at UFRPE who enjoys building software from end to
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Guia Rural**]([https://github.com/[DONO-GUIA-RURAL]/[REPO-GUIA-RURAL])](https://github.com/GuiaRural/GuiaRural) | Specialized guide from UFRPE University, designed for freshmen and international students | TypeScript |
-| [**Airport Simulation**] [(https://github.com/[DONO-AEROPORTO]/[REPO-AEROPORTO])](https://github.com/yanntavares/airport-simulator) | Simulation of airport operations such as flights and runways | Java |
-| [**Haskell Interpreter**][(https://github.com/[DONO-INTERPRETADOR]/[REPO-INTERPRETADOR])](https://github.com/yanntavares/interpretador-haskell) |  Interpreter for a small language, covering parsing and evaluation | Haskell |
-
+| [**Guia Rural**](https://github.com/GuiaRural/GuiaRural) | A guide to UFRPE designed for freshmen and international students | TypeScript |
+| **Airport Simulation** | Simulation of airport operations such as flights and runways | Java |
+| **Haskell Interpreter** | Interpreter for a small language, covering parsing and evaluation | Haskell |
 ---
 
 ### 📌 Others Projects
